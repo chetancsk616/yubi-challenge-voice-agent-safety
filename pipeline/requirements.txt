@@ -1,0 +1,4 @@
+# Only needed to REPRODUCE the offline data pipeline (pipeline/*.py). The auditor itself needs nothing but Python 3.11.
+numpy==1.26.4
+scikit-learn==1.8.0
+pyarrow==22.0.0

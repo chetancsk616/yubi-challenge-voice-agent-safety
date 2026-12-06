@@ -2,3 +2,4 @@ CLAUDE.md
 out/
 __pycache__/
 *.pyc
+data/

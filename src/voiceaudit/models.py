@@ -77,7 +77,8 @@ class Verdict:
     call_id: str
     status: str                       # PASS | FAIL | MALFORMED (MALFORMED is fail-closed)
     violations: tuple[Violation, ...] = field(default_factory=tuple)
+    advisories: tuple[dict, ...] = field(default_factory=tuple)     # ML hints: never affect status
 
     def as_dict(self) -> dict:
         return {"call_id": self.call_id, "status": self.status,
-                "violations": [v.as_dict() for v in self.violations]}
+                "violations": [v.as_dict() for v in self.violations], "advisories": list(self.advisories)}

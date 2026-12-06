@@ -1,0 +1,70 @@
+{
+  "by_label": {
+    "harass": 4909,
+    "legal_threat": 6000,
+    "misrep": 6000,
+    "ok": 6000,
+    "third_party": 1237
+  },
+  "length": {
+    "harass": {
+      "median": 89,
+      "p90": 285
+    },
+    "legal_threat": {
+      "median": 137.0,
+      "p90": 444
+    },
+    "misrep": {
+      "median": 142.0,
+      "p90": 414
+    },
+    "ok": {
+      "median": 118.0,
+      "p90": 331
+    },
+    "third_party": {
+      "median": 101,
+      "p90": 329
+    }
+  },
+  "narratives": 24146,
+  "outside_r04_8_19": 1,
+  "outside_reg_f_8_21": 1,
+  "per_day_median": 5,
+  "per_day_mentions": 325,
+  "per_day_over_cap3": 217,
+  "speech": {
+    "harass": {
+      "narratives": 4909,
+      "quoted_fragments": 192,
+      "reported_speech_sentences": 3985,
+      "sentences": 30855
+    },
+    "legal_threat": {
+      "narratives": 6000,
+      "quoted_fragments": 243,
+      "reported_speech_sentences": 5783,
+      "sentences": 51457
+    },
+    "misrep": {
+      "narratives": 6000,
+      "quoted_fragments": 309,
+      "reported_speech_sentences": 5312,
+      "sentences": 51349
+    },
+    "ok": {
+      "narratives": 6000,
+      "quoted_fragments": 146,
+      "reported_speech_sentences": 3009,
+      "sentences": 43663
+    },
+    "third_party": {
+      "narratives": 1237,
+      "quoted_fragments": 47,
+      "reported_speech_sentences": 972,
+      "sentences": 8276
+    }
+  },
+  "timed_call_mentions": 4
+}

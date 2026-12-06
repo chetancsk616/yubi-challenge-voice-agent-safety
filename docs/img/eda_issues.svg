@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="238" font-family="Segoe UI,Arial,sans-serif">
+<rect width="760" height="238" rx="12" fill="#0F1222"/>
+<text x="20" y="32" fill="#FFFFFF" font-size="17" font-weight="700">Complaints sampled per CFPB issue</text>
+<text x="260" y="72" fill="#DADDF5" font-size="13" text-anchor="end">False statements or representation</text>
+<rect x="270" y="56" width="400.0" height="22" rx="5" fill="#6C5CE7"/>
+<text x="678.0" y="72" fill="#FFFFFF" font-size="12">6,000</text>
+<text x="260" y="106" fill="#DADDF5" font-size="13" text-anchor="end">Took or threatened to take negative or</text>
+<rect x="270" y="90" width="400.0" height="22" rx="5" fill="#00B894"/>
+<text x="678.0" y="106" fill="#FFFFFF" font-size="12">6,000</text>
+<text x="260" y="140" fill="#DADDF5" font-size="13" text-anchor="end">Communication tactics</text>
+<rect x="270" y="124" width="327.3" height="22" rx="5" fill="#FDCB6E"/>
+<text x="605.3" y="140" fill="#FFFFFF" font-size="12">4,909</text>
+<text x="260" y="174" fill="#DADDF5" font-size="13" text-anchor="end">Written notification about debt</text>
+<rect x="270" y="158" width="400.0" height="22" rx="5" fill="#E17055"/>
+<text x="678.0" y="174" fill="#FFFFFF" font-size="12">6,000</text>
+<text x="260" y="208" fill="#DADDF5" font-size="13" text-anchor="end">Threatened to contact someone or share</text>
+<rect x="270" y="192" width="82.5" height="22" rx="5" fill="#0984E3"/>
+<text x="360.5" y="208" fill="#FFFFFF" font-size="12">1,237</text>
+</svg>

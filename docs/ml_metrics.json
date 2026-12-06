@@ -1,0 +1,51 @@
+{
+  "agent_voice_transfer": {
+    "guarantee": {
+      "flagged": 0,
+      "total": 4
+    },
+    "threat": {
+      "flagged": 3,
+      "total": 4
+    }
+  },
+  "any_conduct_recall": 0.164,
+  "cfpb_test": {
+    "harass": {
+      "precision": 0.731,
+      "recall": 0.176,
+      "support": 712
+    },
+    "legal_threat": {
+      "precision": 0.616,
+      "recall": 0.097,
+      "support": 1012
+    },
+    "misrep": {
+      "precision": 0.587,
+      "recall": 0.111,
+      "support": 996
+    },
+    "ok": {
+      "precision": 0.155,
+      "recall": 0.899,
+      "support": 497
+    },
+    "third_party": {
+      "precision": 0.556,
+      "recall": 0.027,
+      "support": 188
+    }
+  },
+  "control_wrongly_flagged": 0.101,
+  "determinism": {
+    "digest": "3f16e54a1538dbdc9c68c676a38b2cdeaba1efb0d66fa6b3a6c92a4ad139b12b",
+    "identical": true,
+    "processes": 4
+  },
+  "model_sha256": "90cb15455040c6d4129a25d36a39b8f7fe6f65089506f5bf21ff2f78bd400909",
+  "sgd_test": {
+    "flagged": 5,
+    "utterances": 34007
+  }
+}

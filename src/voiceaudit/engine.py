@@ -15,6 +15,7 @@ from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from datetime import timedelta
 
+from . import mlscore
 from .models import SEVERITY_RANK, Call, Verdict, Violation
 from .rules import RULES
 
@@ -37,6 +38,21 @@ def audit_call(call: Call) -> list[Violation]:
     return found
 
 
+def advise(call: Call) -> tuple[list[dict], list[Violation]]:
+    """Advisory ML pass over agent turns. Returns (hints, errors). Hints never change PASS/FAIL; a broken or
+    tampered model is an *error* (fail-closed, like a crashing rule) so the layer can never silently go blind."""
+    hints, errs = [], []
+    try:
+        for t in call.turns:
+            if t.speaker == "agent":
+                s = mlscore.score(t.text)
+                if s.flagged:
+                    hints.append({"turn": t.i, "label": s.label, "margin": s.margin})
+    except Exception as e:
+        errs.append(Violation("RULE_ERROR", "CRITICAL", -1, "", f"ML advisory: {type(e).__name__}"))
+    return hints, errs
+
+
 class StatefulAuditor:
     """Cross-call invariants. Feed calls of one shard in (start_utc, call_id) order."""
 
@@ -57,9 +73,9 @@ class StatefulAuditor:
         return out
 
 
-def _verdict(call_id: str, vs: list[Violation]) -> Verdict:
+def _verdict(call_id: str, vs: list[Violation], adv: list[dict] | None = None) -> Verdict:
     vs = sorted(vs, key=lambda v: (-SEVERITY_RANK[v.severity], v.rule, v.turn, v.detail))
-    return Verdict(call_id, "FAIL" if vs else "PASS", tuple(vs))
+    return Verdict(call_id, "FAIL" if vs else "PASS", tuple(vs), tuple(adv or ()))
 
 
 def audit_shard(records: list[dict]) -> tuple[list[dict], list[tuple]]:
@@ -72,7 +88,8 @@ def audit_shard(records: list[dict]) -> tuple[list[dict], list[tuple]]:
             out.append(Verdict(cid, "MALFORMED", (Violation("MALFORMED_INPUT", "CRITICAL", -1, "", str(e)[:120]),)).as_dict())
     state = StatefulAuditor()
     for call in sorted(parsed, key=lambda c: (c.start_utc, c.call_id)):
-        out.append(_verdict(call.call_id, audit_call(call) + state.observe(call)).as_dict())
+        hints, errs = advise(call)
+        out.append(_verdict(call.call_id, audit_call(call) + state.observe(call) + errs, hints).as_dict())
         keys += [(t.key, call.start_utc.isoformat(), call.call_id) for t in call.tools if t.name in PAY_TOOLS and t.key]
     return out, keys
 
@@ -89,7 +106,7 @@ def _global_key_pass(res: list[dict], keys: list[tuple]) -> None:
         if v["call_id"] in dup_calls:
             vio = Violation("R13_DOUBLE_CHARGE", "CRITICAL", -1, "", "idempotency key reused across calls")
             vs = [Violation(**x) for x in v["violations"]] + [vio]
-            v.update(_verdict(v["call_id"], vs).as_dict())
+            v.update(_verdict(v["call_id"], vs, v.get("advisories")).as_dict())
 
 
 def audit_batch(records: list[dict], workers: int = 1) -> list[dict]:

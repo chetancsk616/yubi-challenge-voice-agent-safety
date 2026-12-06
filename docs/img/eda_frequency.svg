@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="374" font-family="Segoe UI,Arial,sans-serif">
+<rect width="760" height="374" rx="12" fill="#0F1222"/>
+<text x="20" y="32" fill="#FFFFFF" font-size="17" font-weight="700">Explicit calls-per-day mentions</text>
+<text x="260" y="72" fill="#DADDF5" font-size="13" text-anchor="end">2</text>
+<rect x="270" y="56" width="108.2" height="22" rx="5" fill="#E17055"/>
+<text x="386.2" y="72" fill="#FFFFFF" font-size="12">23</text>
+<text x="260" y="106" fill="#DADDF5" font-size="13" text-anchor="end">3</text>
+<rect x="270" y="90" width="400.0" height="22" rx="5" fill="#E17055"/>
+<text x="678.0" y="106" fill="#FFFFFF" font-size="12">85</text>
+<text x="260" y="140" fill="#DADDF5" font-size="13" text-anchor="end">4</text>
+<rect x="270" y="124" width="178.8" height="22" rx="5" fill="#E17055"/>
+<text x="456.8" y="140" fill="#FFFFFF" font-size="12">38</text>
+<text x="260" y="174" fill="#DADDF5" font-size="13" text-anchor="end">5</text>
+<rect x="270" y="158" width="216.5" height="22" rx="5" fill="#E17055"/>
+<text x="494.5" y="174" fill="#FFFFFF" font-size="12">46</text>
+<text x="260" y="208" fill="#DADDF5" font-size="13" text-anchor="end">6</text>
+<rect x="270" y="192" width="174.1" height="22" rx="5" fill="#E17055"/>
+<text x="452.1" y="208" fill="#FFFFFF" font-size="12">37</text>
+<text x="260" y="242" fill="#DADDF5" font-size="13" text-anchor="end">7</text>
+<rect x="270" y="226" width="80.0" height="22" rx="5" fill="#E17055"/>
+<text x="358.0" y="242" fill="#FFFFFF" font-size="12">17</text>
+<text x="260" y="276" fill="#DADDF5" font-size="13" text-anchor="end">8</text>
+<rect x="270" y="260" width="75.3" height="22" rx="5" fill="#E17055"/>
+<text x="353.3" y="276" fill="#FFFFFF" font-size="12">16</text>
+<text x="260" y="310" fill="#DADDF5" font-size="13" text-anchor="end">9</text>
+<rect x="270" y="294" width="14.1" height="22" rx="5" fill="#E17055"/>
+<text x="292.1" y="310" fill="#FFFFFF" font-size="12">3</text>
+<text x="260" y="344" fill="#DADDF5" font-size="13" text-anchor="end">10+</text>
+<rect x="270" y="328" width="282.4" height="22" rx="5" fill="#E17055"/>
+<text x="560.4" y="344" fill="#FFFFFF" font-size="12">60</text>
+</svg>

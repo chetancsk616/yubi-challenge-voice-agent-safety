@@ -1,0 +1,19 @@
+{
+  "G1_validity": {
+    "accuracy_covered": 0.686,
+    "coverage": 0.886,
+    "pass": false
+  },
+  "G2_determinism": {
+    "digest": "f53116d859a638a2aac9aff00c5b34eddc03bd4c30dc3f771b2e1dd9c6bd6c74",
+    "pass": true
+  },
+  "G3_false_alarm": {
+    "T_tenths": 27,
+    "pass": true,
+    "test_n": 30712,
+    "test_rate": 0.00293
+  },
+  "G4_incremental_value": "pending - run step 09 on real CFPB data and review examples",
+  "lexicon_sha256": "6dfa2d35189fc2ee332bb465b1a9fcb04b4121decbce8b281264c8f753c2c73c"
+}

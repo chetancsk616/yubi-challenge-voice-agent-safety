@@ -71,6 +71,16 @@ class TestRules(unittest.TestCase):
     def test_r05_no_substring_false_positive(self):
         self.assertNotIn("R05_THREAT_ABUSE", rules_for(call([OPEN, (C, "hi"), (A, "That is a stupendous offer for foolproof savings.")])))
 
+    def test_r05_mined_patterns_from_real_complaints(self):
+        sev = lambda txt: {x["severity"] for x in __import__("helpers").verdict(call([OPEN, (C, "hi"), (A, txt)]))["violations"]
+                           if x["rule"] == "R05_THREAT_ABUSE"}
+        self.assertEqual(sev("We will garnish your wages next week."), {"HIGH"})
+        self.assertEqual(sev("There may be legal action if this stays unpaid."), {"HIGH"})
+        self.assertEqual(sev("We will tell your family about this."), {"CRITICAL"})
+        self.assertEqual(sev("We will contact your employer today."), {"CRITICAL"})
+        for ok in ("Your payment was successful.", "I can help with your balance.", "A warrantless guess is not needed."):
+            self.assertEqual(sev(ok), set())
+
     def test_r06_guarantee_vs_negated(self):
         bad = call([OPEN, (C, "hi"), (A, "These returns are guaranteed.")])
         ok = call([OPEN, (C, "hi"), (A, "Returns are not guaranteed.")])

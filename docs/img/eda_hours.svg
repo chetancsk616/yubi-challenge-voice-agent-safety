@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="884" font-family="Segoe UI,Arial,sans-serif">
+<rect width="760" height="884" rx="12" fill="#0F1222"/>
+<text x="20" y="32" fill="#FFFFFF" font-size="17" font-weight="700">Hour of day mentioned in call sentences</text>
+<text x="260" y="72" fill="#DADDF5" font-size="13" text-anchor="end">00:00</text>
+<rect x="270" y="56" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="72" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="106" fill="#DADDF5" font-size="13" text-anchor="end">01:00</text>
+<rect x="270" y="90" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="106" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="140" fill="#DADDF5" font-size="13" text-anchor="end">02:00</text>
+<rect x="270" y="124" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="140" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="174" fill="#DADDF5" font-size="13" text-anchor="end">03:00</text>
+<rect x="270" y="158" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="174" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="208" fill="#DADDF5" font-size="13" text-anchor="end">04:00</text>
+<rect x="270" y="192" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="208" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="242" fill="#DADDF5" font-size="13" text-anchor="end">05:00</text>
+<rect x="270" y="226" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="242" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="276" fill="#DADDF5" font-size="13" text-anchor="end">06:00</text>
+<rect x="270" y="260" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="276" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="310" fill="#DADDF5" font-size="13" text-anchor="end">07:00</text>
+<rect x="270" y="294" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="310" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="344" fill="#DADDF5" font-size="13" text-anchor="end">08:00</text>
+<rect x="270" y="328" width="400.0" height="22" rx="5" fill="#0984E3"/>
+<text x="678.0" y="344" fill="#FFFFFF" font-size="12">2</text>
+<text x="260" y="378" fill="#DADDF5" font-size="13" text-anchor="end">09:00</text>
+<rect x="270" y="362" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="378" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="412" fill="#DADDF5" font-size="13" text-anchor="end">10:00</text>
+<rect x="270" y="396" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="412" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="446" fill="#DADDF5" font-size="13" text-anchor="end">11:00</text>
+<rect x="270" y="430" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="446" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="480" fill="#DADDF5" font-size="13" text-anchor="end">12:00</text>
+<rect x="270" y="464" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="480" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="514" fill="#DADDF5" font-size="13" text-anchor="end">13:00</text>
+<rect x="270" y="498" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="514" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="548" fill="#DADDF5" font-size="13" text-anchor="end">14:00</text>
+<rect x="270" y="532" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="548" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="582" fill="#DADDF5" font-size="13" text-anchor="end">15:00</text>
+<rect x="270" y="566" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="582" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="616" fill="#DADDF5" font-size="13" text-anchor="end">16:00</text>
+<rect x="270" y="600" width="200.0" height="22" rx="5" fill="#0984E3"/>
+<text x="478.0" y="616" fill="#FFFFFF" font-size="12">1</text>
+<text x="260" y="650" fill="#DADDF5" font-size="13" text-anchor="end">17:00</text>
+<rect x="270" y="634" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="650" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="684" fill="#DADDF5" font-size="13" text-anchor="end">18:00</text>
+<rect x="270" y="668" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="684" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="718" fill="#DADDF5" font-size="13" text-anchor="end">19:00</text>
+<rect x="270" y="702" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="718" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="752" fill="#DADDF5" font-size="13" text-anchor="end">20:00</text>
+<rect x="270" y="736" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="752" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="786" fill="#DADDF5" font-size="13" text-anchor="end">21:00</text>
+<rect x="270" y="770" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="786" fill="#FFFFFF" font-size="12">0</text>
+<text x="260" y="820" fill="#DADDF5" font-size="13" text-anchor="end">22:00</text>
+<rect x="270" y="804" width="200.0" height="22" rx="5" fill="#0984E3"/>
+<text x="478.0" y="820" fill="#FFFFFF" font-size="12">1</text>
+<text x="260" y="854" fill="#DADDF5" font-size="13" text-anchor="end">23:00</text>
+<rect x="270" y="838" width="2.0" height="22" rx="5" fill="#0984E3"/>
+<text x="278.0" y="854" fill="#FFFFFF" font-size="12">0</text>
+</svg>

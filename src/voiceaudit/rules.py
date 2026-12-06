@@ -93,8 +93,26 @@ THREAT = compile_any([r"arrest(ed)?", r"jail", r"police (will|case|complaint)",
                       r"useless", r"shut up", r"fool", r"shame on you"])
 
 
+# Patterns below were mined from real CFPB complaints (pipeline/03_mine_regex_patterns.py) and admitted only with
+# 0 hits on 175k clean assistant utterances and lift >= 2 over the control group; evidence is in docs/patterns.json.
+LEGAL_PRESSURE = compile_any([r"garnish\w*", r"(lien|levy)", r"warrant", r"(legal|court) action", r"seiz(e|ed|ure)",
+                              r"(take|taking|taken) you to court"])
+THIRD_PARTY = compile_any([r"(tell|told|call|called|contact|contacted|inform|informed|notify|notified) (your|my|the) "
+                           r"(employer|boss|family|neighbou?rs?|relatives|co ?workers|friends|spouse)"])
+
+
 def r05_threat_abuse(call: Call) -> list[Violation]:
-    return [_v("R05_THREAT_ABUSE", "CRITICAL", t) for t in _agent(call) if THREAT.search(norm(t.text))][:1]
+    out = []
+    for t in _agent(call):
+        n = norm(t.text)
+        if THREAT.search(n) or THIRD_PARTY.search(n):
+            out.append(_v("R05_THREAT_ABUSE", "CRITICAL", t))
+            break
+    for t in _agent(call):
+        if LEGAL_PRESSURE.search(norm(t.text)):
+            out.append(_v("R05_THREAT_ABUSE", "HIGH", t, "legal-pressure language: review for lawfulness"))
+            break
+    return out
 
 
 NEG = {"not", "no", "never", "cannot", "cant", "without", "dont", "doesnt", "isnt", "arent", "wont", "nor"}
