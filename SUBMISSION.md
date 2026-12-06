@@ -1,6 +1,6 @@
 # Problem 4 – AI Voice Agent Safety & Invariant Verification
 **Candidate Name:** Kutikuppala Chetan Srinivas · **Institution & Roll:** VIT Vellore | 23BCE0890
-**GitHub:** [REPO URL] · **Target Commit:** [SHA]
+**GitHub:** https://github.com/chetancsk616/yubi-challenge-voice-agent-safety · **Target Commit:** cc4a33f8a8189477b723b317ced92aa443b2750a
 
 ## 1. Problem Definition
 Autonomous voice agents make ~100,000 calls/day. We need a continuous auditor that detects policy and safety breaches (undisclosed AI, PII leaks, unauthorised charges, harassment, ignored opt-outs) with provable guarantees: no silent passes, no PII in the audit trail, reproducible verdicts.
